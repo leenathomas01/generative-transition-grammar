@@ -1,0 +1,30 @@
+{
+  "programme": "THE LOOM OF TURNS — The Obstruction Programme",
+  "version": "obstruction-v0.1",
+  "date_utc": "2026-12-11",
+  "non_negotiable_anchor": {
+    "fixed_objective": true,
+    "shared_external_metrics": [
+      "final_residual",
+      "residual_auc",
+      "total_cost",
+      "net_objective_gain"
+    ],
+    "independent_baselines_required": true
+  },
+  "confirmatory_hypotheses": {
+    "H1_residual_geometry": "On magnitude-matched held-out obstructions, temporal + perturbation features achieve higher downstream intervention utility (net residual reduction after action cost) than residual magnitude alone, while exhibiting non-unique regime confusion where mechanisms overlap.",
+    "H2_information_ladder": "Net utility after full cost accounting (acquire + encode + transmit + interpret + return) rises across intermediate rungs (L2/L3/L4) over L0/L1 on specific obstruction types, with diminishing marginal returns past L4.",
+    "H3_complementary_vs_wrong_obstruction": "Genuine complementary cross-substrate assistance outperforms wrong-obstruction (magnitude- and stat-matched), stale, random, and matched source-compute controls on net gain after return-channel cost; failure to beat wrong-obstruction falsifies obstruction-specific causal benefit."
+  },
+  "falsification_criteria": {
+    "H1_falsified_if": "Temporal + perturbation features do not improve held-out intervention utility over magnitude-only baseline across seeds.",
+    "H2_falsified_if": "Intermediate obstruction packets yield zero or negative net utility after accounting for packet + return costs.",
+    "H3_falsified_if": "Matched obstruction packets do not beat wrong-obstruction packets or matched source extra-compute on net objective gain."
+  },
+  "held_out_split": {
+    "train_seeds_fraction": 0.5,
+    "eval_seeds_fraction": 0.5,
+    "magnitude_matched_pairs": true
+  }
+}
