@@ -1,0 +1,191 @@
+{
+  "config": {
+    "train_seeds": [
+      600,
+      601,
+      602,
+      603,
+      604,
+      605,
+      606,
+      607,
+      608,
+      609,
+      610,
+      611,
+      612,
+      613,
+      614,
+      615,
+      616,
+      617,
+      618,
+      619
+    ],
+    "eval_seeds": [
+      700,
+      701,
+      702,
+      703,
+      704,
+      705,
+      706,
+      707,
+      708,
+      709,
+      710,
+      711,
+      712,
+      713,
+      714,
+      715,
+      716,
+      717,
+      718,
+      719,
+      720,
+      721,
+      722,
+      723,
+      724,
+      725,
+      726,
+      727,
+      728,
+      729
+    ],
+    "ticks": 120,
+    "op_weight": 0.00005,
+    "symmetric_kd": false
+  },
+  "fixed": [
+    0.4,
+    0,
+    0.6
+  ],
+  "oracle": {
+    "nominal_damped": [
+      2,
+      0,
+      1.3
+    ],
+    "undamped_resonant": [
+      0.4,
+      0,
+      1.3
+    ],
+    "viscous_stiction_load": [
+      2,
+      0,
+      0.6
+    ],
+    "polarity_inverted": [
+      -0.9,
+      0,
+      0.1
+    ]
+  },
+  "gate0": {
+    "fixed_utility": -0.24311326475541903,
+    "oracle_utility": -0.16385745681838298,
+    "gap": 0.07925580793703604,
+    "threshold": 0.15,
+    "passed": false
+  },
+  "results": {
+    "R0_fixed_optimal": {
+      "mean_utility": -0.24311326475541903,
+      "mean_mse_r": 0.23216278534637538,
+      "mean_mse_u": 0.09125399507536332,
+      "mean_runtime_ops": 0,
+      "by_regime_utility": {
+        "nominal_damped": -0.113551447835938,
+        "undamped_resonant": -0.15203495519467589,
+        "viscous_stiction_load": -0.5239293615026948,
+        "polarity_inverted": -0.18293729448836735
+      }
+    },
+    "R5_oracle_upper_bound": {
+      "mean_utility": -0.16385745681838298,
+      "mean_mse_r": 0.12090030759182215,
+      "mean_mse_u": 0.3579762435546737,
+      "mean_runtime_ops": 0,
+      "by_regime_utility": {
+        "nominal_damped": -0.09428870273344878,
+        "undamped_resonant": -0.12476386010208755,
+        "viscous_stiction_load": -0.32465436808616344,
+        "polarity_inverted": -0.11172289635183211
+      }
+    }
+  },
+  "recovery": "HALTED_GATE0_FAILED",
+  "policy_selection_counts": {
+    "R0_fixed_optimal": {
+      "nominal_damped": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "undamped_resonant": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "viscous_stiction_load": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ],
+      "polarity_inverted": [
+        30,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "R5_oracle_upper_bound": {
+      "nominal_damped": [
+        0,
+        30,
+        0,
+        0,
+        0
+      ],
+      "undamped_resonant": [
+        0,
+        0,
+        30,
+        0,
+        0
+      ],
+      "viscous_stiction_load": [
+        0,
+        0,
+        0,
+        30,
+        0
+      ],
+      "polarity_inverted": [
+        0,
+        0,
+        0,
+        0,
+        30
+      ]
+    }
+  },
+  "selection_count_order": [
+    "fixed",
+    "nominal_damped",
+    "undamped_resonant",
+    "viscous_stiction_load",
+    "polarity_inverted"
+  ]
+}
