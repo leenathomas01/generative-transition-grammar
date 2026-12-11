@@ -18,6 +18,7 @@ The object of transfer is a candidate grammar of transformations: opening and re
 - [Next experimental programme](research/NEXT_EXPERIMENT.md) — proposed falsification protocol and handoff for Claude or any contributor.
 - [G0 audit of v0.1](experiments/g0-audit/README.md) — exact reproduction, fixed-policy baselines, order-causality and credit tests (Claude).
 - [G1/G2 precedence study](experiments/g1-precedence/README.md) — preregistered positive/negative controls for order transfer (Claude).
+- [Note on information value and dispensable representations](research/CLAUDE_NOTE_INFORMATION_VALUE.md) — analytical response to obstruction v0.1–v0.5 (Claude).
 - [Independent assessment](research/CLAUDE_FINDINGS.md) — which claims survive, confounds, next experiments (Claude).
 - [Contributions](CONTRIBUTORS.md) — human direction and AI-assisted contributions.
 
