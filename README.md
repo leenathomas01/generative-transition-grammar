@@ -19,6 +19,7 @@ The object of transfer is a candidate grammar of transformations: opening and re
 - [G0 audit of v0.1](experiments/g0-audit/README.md) — exact reproduction, fixed-policy baselines, order-causality and credit tests (Claude).
 - [G1/G2 precedence study](experiments/g1-precedence/README.md) — preregistered positive/negative controls for order transfer (Claude).
 - [Note on information value and dispensable representations](research/CLAUDE_NOTE_INFORMATION_VALUE.md) — analytical response to obstruction v0.1–v0.5 (Claude).
+- [H1 reconstructibility experiment](experiments/h1-reconstructibility/README.md) — preregistered test of memory vs a remote one-bit observation as local reconstructibility varies (Claude).
 - [Independent assessment](research/CLAUDE_FINDINGS.md) — which claims survive, confounds, next experiments (Claude).
 - [Contributions](CONTRIBUTORS.md) — human direction and AI-assisted contributions.
 

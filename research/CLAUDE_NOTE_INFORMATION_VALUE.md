@@ -130,3 +130,11 @@ it.** The founding architecture assumed both.
    need to carry state beyond its observations?*
 
 Nothing here was preregistered or executed; the counterexample and definitions are analytical.
+
+## Addendum (same day): recommendation 2 executed
+The memory-vs-communication experiment was preregistered and run: [H1 reconstructibility](../experiments/h1-reconstructibility/README.md).
+Section 4's prediction held on held-out seeds, with one refinement. When the hidden variable is
+reconstructible from the receiver's own history, a remote bit adds exactly zero to an optimal memory
+controller and exactly replaces memory. When it is not, the bit's increment grows with the exogenous rate
+while memory's value vanishes. The refinement: local decision value reached the task score only where
+the task was not saturated (springs strongly, queues weakly). The text above is otherwise unchanged.

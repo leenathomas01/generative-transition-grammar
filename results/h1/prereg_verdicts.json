@@ -1,0 +1,628 @@
+{
+ "hypotheses": {
+  "springs": {
+   "H1a mem-obs p0": {
+    "est": [
+     0.163,
+     0.1454,
+     0.1814
+    ],
+    "pass_": true
+   },
+   "H1b membit-mem p0": {
+    "est": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pass_": true
+   },
+   "H2 membit-mem p0.3": {
+    "est": [
+     0.0868,
+     0.0693,
+     0.1062
+    ],
+    "pass_": true
+   },
+   "H2 membit-mem p0.5": {
+    "est": [
+     0.0917,
+     0.0756,
+     0.1095
+    ],
+    "pass_": true
+   },
+   "H3 trend": {
+    "est": [
+     0.0707,
+     0.0492,
+     0.0931
+    ],
+    "pass_": true
+   },
+   "H4 obsbit-mem p0": {
+    "est": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pass_": true
+   },
+   "H5 fresh-delayed p0.3": {
+    "est": [
+     0.2041,
+     0.1807,
+     0.2277
+    ],
+    "pass_": true
+   },
+   "H5 fresh-noisy p0.3": {
+    "est": [
+     0.0987,
+     0.0796,
+     0.1201
+    ],
+    "pass_": true
+   },
+   "H5 fresh-mismatched p0.3": {
+    "est": [
+     0.2431,
+     0.2165,
+     0.2709
+    ],
+    "pass_": true
+   },
+   "H5 fresh-sham p0.3": {
+    "est": [
+     0.2235,
+     0.1979,
+     0.25
+    ],
+    "pass_": true
+   },
+   "H5 mem-sham p0.3 (bad msg harms)": {
+    "est": [
+     0.1367,
+     0.1161,
+     0.1583
+    ],
+    "pass_": true
+   },
+   "H5 mem-mismatched p0.3 (bad msg harms)": {
+    "est": [
+     0.1563,
+     0.1351,
+     0.1796
+    ],
+    "pass_": true
+   },
+   "H6 oracle-membit by p": {
+    "0.0": {
+     "est": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "pass_": true
+    },
+    "0.05": {
+     "est": [
+      0.0008,
+      -0.0005,
+      0.0026
+     ],
+     "pass_": true
+    },
+    "0.15": {
+     "est": [
+      0.002,
+      0.0005,
+      0.004
+     ],
+     "pass_": true
+    },
+    "0.3": {
+     "est": [
+      0.0034,
+      0.001,
+      0.0065
+     ],
+     "pass_": true
+    },
+    "0.5": {
+     "est": [
+      0.0004,
+      -0.0008,
+      0.0023
+     ],
+     "pass_": true
+    }
+   },
+   "H7 physics vs analytic bit|mem": {
+    "0.0": {
+     "physics": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "analytic": 0.0
+    },
+    "0.05": {
+     "physics": [
+      0.021,
+      0.0114,
+      0.0333
+     ],
+     "analytic": 0.583
+    },
+    "0.15": {
+     "physics": [
+      0.0562,
+      0.0398,
+      0.0739
+     ],
+     "analytic": 1.555
+    },
+    "0.3": {
+     "physics": [
+      0.0868,
+      0.0693,
+      0.1062
+     ],
+     "analytic": 2.34
+    },
+    "0.5": {
+     "physics": [
+      0.0917,
+      0.0756,
+      0.1095
+     ],
+     "analytic": 3.044
+    }
+   },
+   "bit|obs by p (remote bit, no memory)": {
+    "0.0": [
+     0.163,
+     0.1454,
+     0.1814
+    ],
+    "0.05": [
+     0.1862,
+     0.1658,
+     0.2088
+    ],
+    "0.15": [
+     0.2124,
+     0.1893,
+     0.2369
+    ],
+    "0.3": [
+     0.1608,
+     0.1418,
+     0.18
+    ],
+    "0.5": [
+     0.1019,
+     0.0871,
+     0.1186
+    ]
+   },
+   "mem-obs by p": {
+    "0.0": [
+     0.163,
+     0.1454,
+     0.1814
+    ],
+    "0.05": [
+     0.1653,
+     0.1468,
+     0.1851
+    ],
+    "0.15": [
+     0.1563,
+     0.1374,
+     0.1773
+    ],
+    "0.3": [
+     0.0751,
+     0.0551,
+     0.0943
+    ],
+    "0.5": [
+     0.004,
+     -0.0199,
+     0.0256
+    ]
+   }
+  },
+  "queues": {
+   "H1a mem-obs p0": {
+    "est": [
+     0.2332,
+     0.1875,
+     0.2778
+    ],
+    "pass_": true
+   },
+   "H1b membit-mem p0": {
+    "est": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pass_": true
+   },
+   "H2 membit-mem p0.3": {
+    "est": [
+     0.0093,
+     0.0008,
+     0.0186
+    ],
+    "pass_": false
+   },
+   "H2 membit-mem p0.5": {
+    "est": [
+     0.0313,
+     0.0158,
+     0.0492
+    ],
+    "pass_": true
+   },
+   "H3 trend": {
+    "est": [
+     0.0303,
+     0.0147,
+     0.0493
+    ],
+    "pass_": true
+   },
+   "H4 obsbit-mem p0": {
+    "est": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "pass_": true
+   },
+   "H5 fresh-delayed p0.3": {
+    "est": [
+     0.101,
+     0.0669,
+     0.1382
+    ],
+    "pass_": true
+   },
+   "H5 fresh-noisy p0.3": {
+    "est": [
+     0.013,
+     0.0033,
+     0.0254
+    ],
+    "pass_": true
+   },
+   "H5 fresh-mismatched p0.3": {
+    "est": [
+     0.0869,
+     0.0562,
+     0.118
+    ],
+    "pass_": true
+   },
+   "H5 fresh-sham p0.3": {
+    "est": [
+     0.0802,
+     0.0543,
+     0.1069
+    ],
+    "pass_": true
+   },
+   "H5 mem-sham p0.3 (bad msg harms)": {
+    "est": [
+     0.0709,
+     0.0439,
+     0.0972
+    ],
+    "pass_": true
+   },
+   "H5 mem-mismatched p0.3 (bad msg harms)": {
+    "est": [
+     0.0776,
+     0.0479,
+     0.1084
+    ],
+    "pass_": true
+   },
+   "H6 oracle-membit by p": {
+    "0.0": {
+     "est": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "pass_": true
+    },
+    "0.05": {
+     "est": [
+      0.0004,
+      -0.0006,
+      0.0017
+     ],
+     "pass_": true
+    },
+    "0.15": {
+     "est": [
+      0.0003,
+      -0.0015,
+      0.0024
+     ],
+     "pass_": true
+    },
+    "0.3": {
+     "est": [
+      -0.0005,
+      -0.0024,
+      0.0021
+     ],
+     "pass_": true
+    },
+    "0.5": {
+     "est": [
+      0.0014,
+      -0.0003,
+      0.0037
+     ],
+     "pass_": true
+    }
+   },
+   "H7 physics vs analytic bit|mem": {
+    "0.0": {
+     "physics": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "analytic": 0.0
+    },
+    "0.05": {
+     "physics": [
+      0.001,
+      -0.0021,
+      0.0051
+     ],
+     "analytic": 0.262
+    },
+    "0.15": {
+     "physics": [
+      0.0022,
+      -0.003,
+      0.0071
+     ],
+     "analytic": 0.803
+    },
+    "0.3": {
+     "physics": [
+      0.0093,
+      0.0008,
+      0.0186
+     ],
+     "analytic": 1.588
+    },
+    "0.5": {
+     "physics": [
+      0.0313,
+      0.0158,
+      0.0492
+     ],
+     "analytic": 2.652
+    }
+   },
+   "bit|obs by p (remote bit, no memory)": {
+    "0.0": [
+     0.2332,
+     0.1875,
+     0.2778
+    ],
+    "0.05": [
+     0.2449,
+     0.2003,
+     0.2862
+    ],
+    "0.15": [
+     0.1626,
+     0.1228,
+     0.2034
+    ],
+    "0.3": [
+     0.0814,
+     0.0517,
+     0.1127
+    ],
+    "0.5": [
+     0.0183,
+     0.0014,
+     0.0376
+    ]
+   },
+   "mem-obs by p": {
+    "0.0": [
+     0.2332,
+     0.1875,
+     0.2778
+    ],
+    "0.05": [
+     0.2442,
+     0.199,
+     0.2867
+    ],
+    "0.15": [
+     0.1603,
+     0.1207,
+     0.2008
+    ],
+    "0.3": [
+     0.0724,
+     0.0423,
+     0.1036
+    ],
+    "0.5": [
+     -0.0109,
+     -0.0241,
+     0.0006
+    ]
+   }
+  }
+ },
+ "means": {
+  "springs|0.0": {
+   "noop": 0.0186,
+   "obs": 0.0186,
+   "prev": 0.1816,
+   "mem": 0.1816,
+   "obs_bit": 0.1816,
+   "obs_bit_sham": 0.0332,
+   "prev_bit": 0.1816,
+   "mem_bit": 0.1816,
+   "mem_bit_delayed": 0.0186,
+   "mem_bit_noisy": 0.0794,
+   "mem_bit_mismatched": 0.0186,
+   "mem_bit_sham": 0.0303,
+   "oracle": 0.1816
+  },
+  "springs|0.05": {
+   "noop": 0.0186,
+   "obs": 0.0186,
+   "prev": 0.1839,
+   "mem": 0.1839,
+   "obs_bit": 0.2048,
+   "obs_bit_sham": 0.0437,
+   "prev_bit": 0.2048,
+   "mem_bit": 0.2049,
+   "mem_bit_delayed": 0.0926,
+   "mem_bit_noisy": 0.1332,
+   "mem_bit_mismatched": 0.0252,
+   "mem_bit_sham": 0.0451,
+   "oracle": 0.2057
+  },
+  "springs|0.15": {
+   "noop": 0.0186,
+   "obs": 0.0404,
+   "prev": 0.1967,
+   "mem": 0.1967,
+   "obs_bit": 0.2527,
+   "obs_bit_sham": 0.0564,
+   "prev_bit": 0.2528,
+   "mem_bit": 0.2529,
+   "mem_bit_delayed": 0.0818,
+   "mem_bit_noisy": 0.1452,
+   "mem_bit_mismatched": 0.0371,
+   "mem_bit_sham": 0.0471,
+   "oracle": 0.2549
+  },
+  "springs|0.3": {
+   "noop": 0.0186,
+   "obs": 0.1339,
+   "prev": 0.2084,
+   "mem": 0.209,
+   "obs_bit": 0.2947,
+   "obs_bit_sham": 0.0864,
+   "prev_bit": 0.3021,
+   "mem_bit": 0.2959,
+   "mem_bit_delayed": 0.0918,
+   "mem_bit_noisy": 0.1972,
+   "mem_bit_mismatched": 0.0527,
+   "mem_bit_sham": 0.0723,
+   "oracle": 0.2993
+  },
+  "springs|0.5": {
+   "noop": 0.0186,
+   "obs": 0.2291,
+   "prev": 0.2299,
+   "mem": 0.2331,
+   "obs_bit": 0.331,
+   "obs_bit_sham": 0.1537,
+   "prev_bit": 0.3309,
+   "mem_bit": 0.3247,
+   "mem_bit_delayed": 0.1114,
+   "mem_bit_noisy": 0.2364,
+   "mem_bit_mismatched": 0.0872,
+   "mem_bit_sham": 0.1028,
+   "oracle": 0.3252
+  },
+  "queues|0.0": {
+   "noop": 0.2724,
+   "obs": 0.2724,
+   "prev": 0.5056,
+   "mem": 0.5056,
+   "obs_bit": 0.5056,
+   "obs_bit_sham": 0.3629,
+   "prev_bit": 0.5056,
+   "mem_bit": 0.5056,
+   "mem_bit_delayed": 0.2724,
+   "mem_bit_noisy": 0.4781,
+   "mem_bit_mismatched": 0.2876,
+   "mem_bit_sham": 0.3558,
+   "oracle": 0.5056
+  },
+  "queues|0.05": {
+   "noop": 0.2724,
+   "obs": 0.2579,
+   "prev": 0.5022,
+   "mem": 0.5022,
+   "obs_bit": 0.5029,
+   "obs_bit_sham": 0.4087,
+   "prev_bit": 0.5032,
+   "mem_bit": 0.5032,
+   "mem_bit_delayed": 0.3785,
+   "mem_bit_noisy": 0.4841,
+   "mem_bit_mismatched": 0.3446,
+   "mem_bit_sham": 0.3775,
+   "oracle": 0.5036
+  },
+  "queues|0.15": {
+   "noop": 0.2724,
+   "obs": 0.3401,
+   "prev": 0.5004,
+   "mem": 0.5004,
+   "obs_bit": 0.5027,
+   "obs_bit_sham": 0.3969,
+   "prev_bit": 0.5026,
+   "mem_bit": 0.5026,
+   "mem_bit_delayed": 0.3863,
+   "mem_bit_noisy": 0.4741,
+   "mem_bit_mismatched": 0.3942,
+   "mem_bit_sham": 0.3876,
+   "oracle": 0.5029
+  },
+  "queues|0.3": {
+   "noop": 0.2724,
+   "obs": 0.4194,
+   "prev": 0.4918,
+   "mem": 0.4918,
+   "obs_bit": 0.5007,
+   "obs_bit_sham": 0.4133,
+   "prev_bit": 0.5007,
+   "mem_bit": 0.5011,
+   "mem_bit_delayed": 0.4001,
+   "mem_bit_noisy": 0.4881,
+   "mem_bit_mismatched": 0.4142,
+   "mem_bit_sham": 0.4209,
+   "oracle": 0.5006
+  },
+  "queues|0.5": {
+   "noop": 0.2724,
+   "obs": 0.4797,
+   "prev": 0.4948,
+   "mem": 0.4688,
+   "obs_bit": 0.498,
+   "obs_bit_sham": 0.4264,
+   "prev_bit": 0.498,
+   "mem_bit": 0.5001,
+   "mem_bit_delayed": 0.4099,
+   "mem_bit_noisy": 0.4916,
+   "mem_bit_mismatched": 0.44,
+   "mem_bit_sham": 0.4446,
+   "oracle": 0.5015
+  }
+ }
+}
