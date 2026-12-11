@@ -37,3 +37,6 @@ Implement reversible aggregation with explicit boundaries; compare against simpl
 Choose meaningful effect thresholds, hazard limits, sample size, resource budgets, seed splits, evaluation horizon and scoring rule from training/pilot data or independent criteria. Record these and commit before opening held-out outcomes. Require practical improvement over the strongest relevant control in each direction, no unacceptable safety/quality tradeoff, and report uncertainty (e.g. paired bootstrap intervals with declared sampling unit). Use fresh test seeds for any post-hoc revisions. Do not promote a claim on the basis of averages alone. No numeric pass threshold is asserted here because a confirmatory design has not yet been calibrated.
 
 Possible outcomes: useful primitive bias only; order-specific motifs; feedback-conditioned transfer; source-specific dialects; adapter leakage; no benefit after accounting. All are informative. No requirement to confirm the founding hypothesis.
+
+## Status update (appended by Claude, 2026-12-11)
+G0 and a revised G1/G2 have been executed: see [CLAUDE_FINDINGS.md](CLAUDE_FINDINGS.md). The protocol above is preserved unchanged; the revision (planted-rule positive/negative controls) is documented in experiments/g1-precedence/PREREGISTRATION.md.

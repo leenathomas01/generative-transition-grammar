@@ -1,0 +1,147 @@
+{
+ "H1": {
+  "queues->springs": {
+   "diff": 0.0248,
+   "ci": [
+    0.0181,
+    0.032
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": 0.0027,
+   "ci": [
+    -0.0004,
+    0.0062
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "partial"
+ },
+ "H3": {
+  "queues->springs": {
+   "diff": 0.028,
+   "ci": [
+    0.0232,
+    0.033
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0309,
+   "ci": [
+    -0.0409,
+    -0.0215
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "partial"
+ },
+ "H4": {
+  "queues->springs": {
+   "diff": 0.0275,
+   "ci": [
+    0.0228,
+    0.0326
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0043,
+   "ci": [
+    -0.01,
+    0.0016
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "partial"
+ },
+ "H5": {
+  "queues->springs": {
+   "diff": 0.026,
+   "ci": [
+    0.0208,
+    0.0313
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0573,
+   "ci": [
+    -0.0726,
+    -0.0432
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict_noninferior(>=-delta)": "partial",
+  "q->s_superior(>delta,CI>0)": true
+ },
+ "H6": {
+  "queues->springs": {
+   "diff": -0.0019,
+   "ci": [
+    -0.0033,
+    -0.0005
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0209,
+   "ci": [
+    -0.0324,
+    -0.0087
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "supported"
+ },
+ "H7": {
+  "queues->springs": {
+   "diff": -0.0002,
+   "ci": [
+    -0.0067,
+    0.0063
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0015,
+   "ci": [
+    -0.0117,
+    0.0072
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "grammar_view(>delta,CI>0)": "not supported",
+  "reactive_view(|diff|<delta)": "supported"
+ },
+ "H2": {
+  "queues->springs": {
+   "diff": 0.0198,
+   "ci": [
+    0.0123,
+    0.0279
+   ]
+  },
+  "springs->queues": {
+   "diff": -0.0064,
+   "ci": [
+    -0.0204,
+    0.0046
+   ]
+  },
+  "verdict": "partial"
+ }
+}

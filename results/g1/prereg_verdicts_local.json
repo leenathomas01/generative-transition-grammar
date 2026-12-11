@@ -1,0 +1,147 @@
+{
+ "H1": {
+  "queues->springs": {
+   "diff": 0.0536,
+   "ci": [
+    0.0459,
+    0.0624
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": 0.0432,
+   "ci": [
+    0.0343,
+    0.0528
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "supported"
+ },
+ "H3": {
+  "queues->springs": {
+   "diff": 0.0558,
+   "ci": [
+    0.0487,
+    0.0638
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": 0.0377,
+   "ci": [
+    0.0236,
+    0.0521
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "supported"
+ },
+ "H4": {
+  "queues->springs": {
+   "diff": 0.0621,
+   "ci": [
+    0.055,
+    0.0698
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": 0.0888,
+   "ci": [
+    0.073,
+    0.1049
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "supported"
+ },
+ "H5": {
+  "queues->springs": {
+   "diff": 0.0296,
+   "ci": [
+    0.0219,
+    0.0375
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0495,
+   "ci": [
+    -0.0689,
+    -0.0309
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict_noninferior(>=-delta)": "partial",
+  "q->s_superior(>delta,CI>0)": true
+ },
+ "H6": {
+  "queues->springs": {
+   "diff": -0.011,
+   "ci": [
+    -0.0131,
+    -0.0088
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0573,
+   "ci": [
+    -0.0712,
+    -0.0448
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "verdict": "supported"
+ },
+ "H7": {
+  "queues->springs": {
+   "diff": -0.0229,
+   "ci": [
+    -0.0368,
+    -0.0098
+   ],
+   "delta": 0.0134,
+   "n": 100
+  },
+  "springs->queues": {
+   "diff": -0.0043,
+   "ci": [
+    -0.019,
+    0.01
+   ],
+   "delta": 0.0243,
+   "n": 100
+  },
+  "grammar_view(>delta,CI>0)": "not supported",
+  "reactive_view(|diff|<delta)": "partial"
+ },
+ "H2": {
+  "queues->springs": {
+   "diff": 0.0499,
+   "ci": [
+    0.0412,
+    0.059
+   ]
+  },
+  "springs->queues": {
+   "diff": 0.0412,
+   "ci": [
+    0.031,
+    0.0521
+   ]
+  },
+  "verdict": "supported"
+ }
+}

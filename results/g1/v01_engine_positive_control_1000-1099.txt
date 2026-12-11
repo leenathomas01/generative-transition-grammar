@@ -1,0 +1,4 @@
+springs -> queues matched {'atomic': 0.2397, 'transfer_frozen': 0.2393, 'shuffled_frozen': 0.2393, 'bag_atomic': 0.2359} frozen-bag +0.0034 [-0.0018,+0.0093]
+springs -> queues mismatch {'atomic': 0.2411, 'transfer_frozen': 0.2333, 'shuffled_frozen': 0.2362, 'bag_atomic': 0.2337} frozen-bag -0.0005 [-0.0041,+0.0033]
+queues -> springs matched {'atomic': 0.0068, 'transfer_frozen': 0.0083, 'shuffled_frozen': 0.0081, 'bag_atomic': 0.0088} frozen-bag -0.0005 [-0.0009,-0.0001]
+queues -> springs mismatch {'atomic': 0.007, 'transfer_frozen': 0.0078, 'shuffled_frozen': 0.0074, 'bag_atomic': 0.0082} frozen-bag -0.0003 [-0.0008,+0.0001]
