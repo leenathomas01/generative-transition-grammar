@@ -1,0 +1,20 @@
+{
+  "programme": "THE LOOM OF TURNS — The Obstruction Programme",
+  "version": "obstruction-v0.2",
+  "date_utc": "2026-12-11",
+  "fixed_objective": {
+    "target": "x_star = zeros(6)",
+    "primary_metric": "net_incremental_utility_final",
+    "secondary_metric": "net_incremental_utility_auc"
+  },
+  "confirmatory_hypotheses": {
+    "H1_helper_dynamics_causal": "assisted_helper (K=8) outperforms ctrl_decoder_no_helper (K=0) on net_incremental_utility across magnitude-matched obstructions, demonstrating causal contribution from helper native evolution.",
+    "H2_l1_blindspot_vs_l2_l4": "L1_mag improves stagnation but degrades oscillation (pumping drive into an underdamped system), whereas L2_temporal, L3_probe, and L4_temp_probe resolve both regimes and achieve positive net incremental utility after full cost accounting.",
+    "H3_wrong_obstruction_specificity": "assisted_helper_L4 outperforms magnitude-matched ctrl_wrong_obstruction, ctrl_stale_packet, ctrl_random_packet, and ctrl_source_extra_compute on net_incremental_utility."
+  },
+  "falsification_criteria": {
+    "H1_falsified_if": "assisted_helper (K=8) does not exceed ctrl_decoder_no_helper (K=0) on net_incremental_utility.",
+    "H2_falsified_if": "L2/L3/L4 fail to outperform L1_mag on oscillation or yield negative net_incremental_utility after probe, packet, helper, and return costs.",
+    "H3_falsified_if": "assisted_helper_L4 fails to beat magnitude-matched ctrl_wrong_obstruction or ctrl_source_extra_compute."
+  }
+}
