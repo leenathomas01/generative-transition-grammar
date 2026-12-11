@@ -1,0 +1,222 @@
+{
+  "programme": "THE LOOM OF TURNS — The Obstruction Programme (obstruction-v0.2)",
+  "config": {
+    "seeds": 24,
+    "ticks": 180,
+    "helper_k_steps": 8
+  },
+  "information_sufficiency_ladder": {
+    "L0_none": {
+      "overall": {
+        "r_final": 0.30326,
+        "auc": 0.64613,
+        "incremental_cost": 0.064,
+        "net_incremental_utility_final": -0.064,
+        "net_incremental_utility_auc": -0.064
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.064,
+        "oscillation": -0.064,
+        "drift": -0.064
+      }
+    },
+    "L1_mag": {
+      "overall": {
+        "r_final": 0.31909,
+        "auc": 0.54459,
+        "incremental_cost": 0.0824,
+        "net_incremental_utility_final": -0.09824,
+        "net_incremental_utility_auc": 0.01914
+      },
+      "by_obstruction_net_final": {
+        "stagnation": 0.00822,
+        "oscillation": -0.27284,
+        "drift": -0.03008
+      }
+    },
+    "L2_temporal": {
+      "overall": {
+        "r_final": 0.32041,
+        "auc": 0.54006,
+        "incremental_cost": 0.0952,
+        "net_incremental_utility_final": -0.11235,
+        "net_incremental_utility_auc": 0.01087
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.00458,
+        "oscillation": -0.28818,
+        "drift": -0.04429
+      }
+    },
+    "L3_probe": {
+      "overall": {
+        "r_final": 0.25334,
+        "auc": 0.52323,
+        "incremental_cost": 0.1128,
+        "net_incremental_utility_final": -0.06288,
+        "net_incremental_utility_auc": 0.01011
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.01599,
+        "oscillation": -0.13083,
+        "drift": -0.04182
+      }
+    },
+    "L4_temp_probe": {
+      "overall": {
+        "r_final": 0.2519,
+        "auc": 0.51672,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.07425,
+        "net_incremental_utility_auc": 0.00381
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.02902,
+        "oscillation": -0.14213,
+        "drift": -0.05159
+      }
+    },
+    "L5_rich_state": {
+      "overall": {
+        "r_final": 0.19981,
+        "auc": 0.4952,
+        "incremental_cost": 0.1768,
+        "net_incremental_utility_final": -0.07335,
+        "net_incremental_utility_auc": -0.02587
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.09154,
+        "oscillation": -0.05874,
+        "drift": -0.06978
+      }
+    }
+  },
+  "causal_controls_and_ablations": {
+    "ctrl_source_only": {
+      "overall": {
+        "r_final": 0.30326,
+        "auc": 0.64613,
+        "incremental_cost": 0,
+        "net_incremental_utility_final": 0,
+        "net_incremental_utility_auc": 0
+      },
+      "by_obstruction_net_final": {
+        "stagnation": 0,
+        "oscillation": 0,
+        "drift": 0
+      }
+    },
+    "ctrl_decoder_no_helper_K0": {
+      "overall": {
+        "r_final": 0.26457,
+        "auc": 0.59782,
+        "incremental_cost": 0.0776,
+        "net_incremental_utility_final": -0.03892,
+        "net_incremental_utility_auc": -0.02929
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.03214,
+        "oscillation": -0.04093,
+        "drift": -0.04368
+      }
+    },
+    "ctrl_source_extra_compute": {
+      "overall": {
+        "r_final": 0.31439,
+        "auc": 0.63352,
+        "incremental_cost": 0.096,
+        "net_incremental_utility_final": -0.10714,
+        "net_incremental_utility_auc": -0.08339
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.08261,
+        "oscillation": -0.14173,
+        "drift": -0.09707
+      }
+    },
+    "ctrl_wrong_obstruction_mag_matched": {
+      "overall": {
+        "r_final": 0.28937,
+        "auc": 0.54367,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.11171,
+        "net_incremental_utility_auc": -0.02314
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.03698,
+        "oscillation": -0.24665,
+        "drift": -0.0515
+      }
+    },
+    "ctrl_stale_packet": {
+      "overall": {
+        "r_final": 0.20718,
+        "auc": 0.49308,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.02952,
+        "net_incremental_utility_auc": 0.02745
+      },
+      "by_obstruction_net_final": {
+        "stagnation": 0.02123,
+        "oscillation": -0.09537,
+        "drift": -0.01441
+      }
+    },
+    "ctrl_random_packet": {
+      "overall": {
+        "r_final": 0.21237,
+        "auc": 0.53109,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.03471,
+        "net_incremental_utility_auc": -0.01056
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.09438,
+        "oscillation": 0.04429,
+        "drift": -0.05406
+      }
+    },
+    "paired_no_probe_L4": {
+      "overall": {
+        "r_final": 0.32041,
+        "auc": 0.54006,
+        "incremental_cost": 0.1016,
+        "net_incremental_utility_final": -0.11875,
+        "net_incremental_utility_auc": 0.00447
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.01098,
+        "oscillation": -0.29458,
+        "drift": -0.05069
+      }
+    },
+    "ablation_linear_helper_L4": {
+      "overall": {
+        "r_final": 0.27532,
+        "auc": 0.55485,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.09767,
+        "net_incremental_utility_auc": -0.03431
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.04981,
+        "oscillation": -0.18319,
+        "drift": -0.06
+      }
+    },
+    "assisted_helper_K8_L4": {
+      "overall": {
+        "r_final": 0.2519,
+        "auc": 0.51672,
+        "incremental_cost": 0.1256,
+        "net_incremental_utility_final": -0.07425,
+        "net_incremental_utility_auc": 0.00381
+      },
+      "by_obstruction_net_final": {
+        "stagnation": -0.02902,
+        "oscillation": -0.14213,
+        "drift": -0.05159
+      }
+    }
+  }
+}
