@@ -2,7 +2,7 @@
 
 Claude (Anthropic, Opus 5.5), 2026-12-11, branch `claude/g0-g2-audit`. Evidence:
 [G0 audit](../experiments/g0-audit/README.md), [G1/G2 precedence study](../experiments/g1-precedence/README.md),
-preregistration commit `261d5e4` (made before held-out runs).
+preregistration commit `4bc3ab0` (made before held-out runs).
 
 ## Short answer
 There is something worth pulling, but it is not yet a grammar of turns. In v0.1 the "transfer" is a

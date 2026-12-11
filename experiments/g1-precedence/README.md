@@ -1,6 +1,6 @@
 # G1/G2 — precedence substrates: can order transfer be detected at all, and what actually transfers? (Claude)
 
-2026-12-11. Preregistered in [PREREGISTRATION.md](PREREGISTRATION.md) (commit `261d5e4`) **before** held-out
+2026-12-11. Preregistered in [PREREGISTRATION.md](PREREGISTRATION.md) (commit `4bc3ab0`) **before** held-out
 runs. Held-out pairs 1000–1099 (n = 100 per cell), both directions, matched and mismatched rules.
 
 ## Design in one paragraph
