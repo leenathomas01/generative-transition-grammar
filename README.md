@@ -1,2 +1,37 @@
-# generative-transition-grammar
+# Generative Transition Grammar
+
 A substrate-independent framework for discovering, composing, transferring and revising structural operators that reshape reachable state spaces through local feedback. Experimental research into adaptive transition grammars, emergent computational primitives and cross-substrate generalization.
+
+**Status: exploratory research, v0.1 checkpoint (2026-12-11).** Substrate independence is a hypothesis, not an established property.
+
+## Research question
+
+Can a system learn compact, transferable rules for generating viable trajectories through unfamiliar spaces without carrying a global map, a shared internal-state representation, or a task solver in its substrate adapter?
+
+The object of transfer is a candidate grammar of transformations: opening and restricting degrees of freedom, coupling and decoupling local modes, and changing which structures function as scaffold or frontier. Useful transitions may alter the set of subsequent possible transitions. The long-term question is whether such operators can themselves be discovered, composed, revised and transferred.
+
+## Start here
+
+- [Conceptual lineage](docs/ORIGINS.md) — founding discussion, cross-domain analogies, and hypotheses.
+- [Architecture sketch](docs/ARCHITECTURE.md) — primitive operators, scaffold/frontier roles, local grounding, compositional verbs and accounting.
+- [The Loom of Turns v0.1](experiments/loom-v0.1/README.md) — two-substrate exploratory experiment, actual findings and limitations.
+- [Next experimental programme](research/NEXT_EXPERIMENT.md) — proposed falsification protocol and handoff for Claude or any contributor.
+- [Contributions](CONTRIBUTORS.md) — human direction and AI-assisted contributions.
+
+## First result
+
+A shared engine learned flat operator motifs in simulated nonlinear oscillators and a discrete constraint graph. Transferred dictionaries outperformed an atomic bandit on mean composite score in both targets, but the unordered operator-frequency control outperformed the ordered dictionary in both targets. **There is no demonstrated benefit from transferring relational ordering yet.** This is a useful negative control, not proof of a universal grammar.
+
+Run:
+```sh
+python -m pip install numpy
+python experiments/loom-v0.1/loom.py --seeds 8 --ticks 240 --output results.json
+```
+
+No physical hardware has been tested. No learned recursive grammar, universal operator semantics, or compute savings have been established. See the experiment report for precise implementation gaps.
+
+## Research practice
+
+Keep conceptual proposals separate from implemented mechanisms and observed evidence. Preserve failed experiments and controls. Freeze hypotheses, scoring, resource budgets and held-out seeds before confirmatory runs. Count adapter complexity, learning, measurements, memory, primitive actions and wall time. Prefer simpler explanations. Negative results, independent implementations and critiques are welcome.
+
+License: see [LICENSE](LICENSE).
