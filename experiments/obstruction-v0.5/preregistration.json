@@ -1,0 +1,23 @@
+{
+  "programme": "THE LOOM OF TURNS — The Obstruction Programme",
+  "version": "obstruction-v0.5",
+  "date_utc": "2026-12-11",
+  "benchmark": "Canonical 2-DOF Coupled Mechanical Plant with Unknown Polarity, Resonance, and Viscous Load",
+  "shared_constraints": {
+    "target": "x_star = [0.0, 0.0]",
+    "horizon_ticks": 120,
+    "actuation_saturation": 1.5,
+    "energy_penalty_lambda_u": 0.12,
+    "policy_class": "Saturated PID state-feedback u = clip(kp * e + ki * I - kd * v, -1.5, 1.5)"
+  },
+  "gate0_identifiability": {
+    "metric": "delta_oracle = U(oracle_held_out) - U(fixed_optimal_held_out)",
+    "minimum_meaningful_gap": 0.15,
+    "rule": "If delta_oracle <= 0.15 on held-out eval seeds, halt and reject benchmark as non-identifiable."
+  },
+  "confirmatory_hypotheses": {
+    "H0_oracle_gap_exists": "On held-out eval seeds, U(R5_oracle_upper_bound) exceeds U(R0_fixed_optimal) by > 0.15 utility units, while ctrl_wrong_regime_oracle degrades utility below R0_fixed_optimal.",
+    "H1_passive_identifiability_ceiling": "Passive summaries (R1_passive_1bit, R2_passive_summary) recover less than 50% of delta_oracle because actuator polarity inversion cannot be reliably distinguished without excitation.",
+    "H2_minimal_active_probe_recovery": "A single bounded test pulse with a 1-bit readout (R3_active_probe_1bit) recovers > 60% of delta_oracle after full energy and op accounting, and a 2-scalar readout (R4_active_probe_2scalar) recovers > 85%."
+  }
+}
