@@ -1,0 +1,238 @@
+{
+  "programme": "THE LOOM OF TURNS — The Obstruction Programme (obstruction-v0.3)",
+  "config": {
+    "seeds": 24,
+    "ticks": 180
+  },
+  "local_vs_substrate_showdown_L4": {
+    "ctrl_source_only": {
+      "overall": {
+        "r_final": 0.30477,
+        "auc": 0.64899,
+        "inc_cost_equal_ops": 0,
+        "net_final_equal_ops": 0,
+        "net_auc_equal_ops": 0,
+        "net_final_cheap_helper_005": 0
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": 0,
+        "oscillation": 0,
+        "drift": 0
+      }
+    },
+    "ctrl_source_extra_local_ops": {
+      "overall": {
+        "r_final": 0.30085,
+        "auc": 0.64651,
+        "inc_cost_equal_ops": 0.432,
+        "net_final_equal_ops": -0.42808,
+        "net_auc_equal_ops": -0.42952,
+        "net_final_cheap_helper_005": -0.42808
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.42819,
+        "oscillation": -0.42828,
+        "drift": -0.42777
+      }
+    },
+    "ctrl_local_equivalent_L4": {
+      "overall": {
+        "r_final": 0.22834,
+        "auc": 0.5144,
+        "inc_cost_equal_ops": 0.1112,
+        "net_final_equal_ops": -0.03476,
+        "net_auc_equal_ops": 0.02339,
+        "net_final_cheap_helper_005": -0.03476
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.04209,
+        "oscillation": -0.01974,
+        "drift": -0.04247
+      }
+    },
+    "ctrl_decoder_no_helper_K0_L4": {
+      "overall": {
+        "r_final": 0.26847,
+        "auc": 0.59771,
+        "inc_cost_equal_ops": 0.064,
+        "net_final_equal_ops": -0.02769,
+        "net_auc_equal_ops": -0.01273,
+        "net_final_cheap_helper_005": -0.02769
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.02379,
+        "oscillation": -0.02569,
+        "drift": -0.0336
+      }
+    },
+    "ctrl_wrong_obstruction_strict_L4": {
+      "overall": {
+        "r_final": 0.2578,
+        "auc": 0.55994,
+        "inc_cost_equal_ops": 0.1216,
+        "net_final_equal_ops": -0.07462,
+        "net_auc_equal_ops": -0.03255,
+        "net_final_cheap_helper_005": -0.0199
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.06568,
+        "oscillation": -0.11997,
+        "drift": -0.03822
+      },
+      "wrong_packet_strict_match_mean_dr": 0.00494,
+      "wrong_packet_strict_match_count": 288
+    },
+    "ctrl_stale_packet_L4": {
+      "overall": {
+        "r_final": 0.20255,
+        "auc": 0.50743,
+        "inc_cost_equal_ops": 0.1216,
+        "net_final_equal_ops": -0.01938,
+        "net_auc_equal_ops": 0.01996,
+        "net_final_cheap_helper_005": 0.03534
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.01822,
+        "oscillation": -0.01412,
+        "drift": -0.0258
+      }
+    },
+    "ctrl_random_packet_L4": {
+      "overall": {
+        "r_final": 0.22229,
+        "auc": 0.53358,
+        "inc_cost_equal_ops": 0.1216,
+        "net_final_equal_ops": -0.03912,
+        "net_auc_equal_ops": -0.00619,
+        "net_final_cheap_helper_005": 0.0156
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.0957,
+        "oscillation": 0.04656,
+        "drift": -0.06821
+      }
+    },
+    "paired_no_probe_local_L4": {
+      "overall": {
+        "r_final": 0.31014,
+        "auc": 0.53501,
+        "inc_cost_equal_ops": 0.0632,
+        "net_final_equal_ops": -0.06856,
+        "net_auc_equal_ops": 0.05078,
+        "net_final_cheap_helper_005": -0.06856
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": 0.03615,
+        "oscillation": -0.2207,
+        "drift": -0.02114
+      }
+    },
+    "assisted_stateless_helper_L4": {
+      "overall": {
+        "r_final": 0.22834,
+        "auc": 0.5144,
+        "inc_cost_equal_ops": 0.1216,
+        "net_final_equal_ops": -0.04516,
+        "net_auc_equal_ops": 0.01299,
+        "net_final_cheap_helper_005": 0.00956
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.05249,
+        "oscillation": -0.03014,
+        "drift": -0.05287
+      }
+    },
+    "assisted_persistent_helper_L4": {
+      "overall": {
+        "r_final": 0.17371,
+        "auc": 0.48975,
+        "inc_cost_equal_ops": 0.1216,
+        "net_final_equal_ops": 0.00947,
+        "net_auc_equal_ops": 0.03764,
+        "net_final_cheap_helper_005": 0.06419
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.02508,
+        "oscillation": 0.0176,
+        "drift": 0.03587
+      }
+    }
+  },
+  "local_information_ladder": {
+    "L0_none": {
+      "overall": {
+        "r_final": 0.30477,
+        "auc": 0.64899,
+        "inc_cost_equal_ops": 0.0632,
+        "net_final_equal_ops": -0.0632,
+        "net_auc_equal_ops": -0.0632,
+        "net_final_cheap_helper_005": -0.0632
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.0632,
+        "oscillation": -0.0632,
+        "drift": -0.0632
+      }
+    },
+    "L1_mag": {
+      "overall": {
+        "r_final": 0.32374,
+        "auc": 0.53969,
+        "inc_cost_equal_ops": 0.0632,
+        "net_final_equal_ops": -0.08217,
+        "net_auc_equal_ops": 0.0461,
+        "net_final_cheap_helper_005": -0.08217
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": 0.03615,
+        "oscillation": -0.25275,
+        "drift": -0.0299
+      }
+    },
+    "L2_temporal": {
+      "overall": {
+        "r_final": 0.31014,
+        "auc": 0.53501,
+        "inc_cost_equal_ops": 0.0632,
+        "net_final_equal_ops": -0.06856,
+        "net_auc_equal_ops": 0.05078,
+        "net_final_cheap_helper_005": -0.06856
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": 0.03615,
+        "oscillation": -0.2207,
+        "drift": -0.02114
+      }
+    },
+    "L3_probe": {
+      "overall": {
+        "r_final": 0.23069,
+        "auc": 0.51895,
+        "inc_cost_equal_ops": 0.1112,
+        "net_final_equal_ops": -0.03712,
+        "net_auc_equal_ops": 0.01884,
+        "net_final_cheap_helper_005": -0.03712
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.04122,
+        "oscillation": -0.02675,
+        "drift": -0.04338
+      }
+    },
+    "L4_temp_probe": {
+      "overall": {
+        "r_final": 0.22834,
+        "auc": 0.5144,
+        "inc_cost_equal_ops": 0.1112,
+        "net_final_equal_ops": -0.03476,
+        "net_auc_equal_ops": 0.02339,
+        "net_final_cheap_helper_005": -0.03476
+      },
+      "by_obstruction_net_final_equal_ops": {
+        "stagnation": -0.04209,
+        "oscillation": -0.01974,
+        "drift": -0.04247
+      }
+    }
+  }
+}
