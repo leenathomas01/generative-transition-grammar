@@ -1,0 +1,29 @@
+# Obstruction v0.4 — Bare-Metal Ablation
+
+Gemini supplied the model and original tuning/evaluation protocol via Zee. ChatGPT wrote a vectorized transcription of the supplied numerical logic (not byte-identical; no intentional changes to equations or tuning), executed a 2+2-seed smoke run and full 16+24-seed run, and added post-hoc controls. No independent equivalence test against Gemini's original scalar program. The uploaded files match the executed local files by Git blob SHA: e88b26e3d6d9766f73de5f3c405698f9235ab85e (main script), 48e5efdd11473943a01646ad04569d210f7b8dd2 (audit script). NumPy 2.3.5.
+
+## Reproduce
+From this directory:
+    python -m pip install numpy
+    python run_obstruction_v04.py --train-seeds 16 --eval-seeds 24 --ticks 180 --op-weight 0.0001 --output results_obstruction_v04.json
+    python audit_controls.py
+
+Selected aggregate values are archived in results_summary.json. The executable generates the full JSON with selected parameters. The proposed train/eval split is respected; post-hoc controls reuse evaluation seeds and are exploratory, not independently confirmed. No formally registered confirmatory protocol. No merging of previous branches.
+
+## Findings
+- Original tuned constant gains (.95,.75) beat all supplied controllers in aggregate on both net endpoint and AUC (+.18272,+.26923), with no additional runtime control ops in ledger.
+- Expanded constant grid includes adaptive controller upper bound (1.45,1.45). Training chooses both maximum gains; net final +.22739, AUC +.33950, beats supplied methods on net final in every regime. This suggests a task that rewards high drive/damping, not strong evidence of the value of sensing.
+- One-bit +.15954 final vs constant-positive bit +.16049 with identical parameters and charged computation; train-retuned positive bit +.16561. Original bit positive 78.385% overall and 96.875% in oscillation. It is not a reliable underdamped-versus-stalled flag. Bit has a favorable effect on oscillation compared with always positive, but not aggregate gain. An always-positive bit is a predetermined schedule with no observation input required; same charges intentionally retained for causal comparison.
+- Probe estimate vs actual shadow delta pooled Pearson r=.354 over 1152 events, includes duplicate controller conditions (M4 is identical to probed persistent). Moderate association does not establish identification of damping or impedance. With same parameters, timing and accounting: real probe feature enabled +.10437 final; real probe feature withheld +.03734; zero-pulse sham withheld +.04754; zero-pulse sham curvature enabled +.06434. Sham true shadow delta identically zero. Thus passive curvature provides some useful information, and real probing with feature enabled helps this controller in aggregate in these exploratory comparisons; no evidence it beats best constant controller or uniquely measures impedance. Probe contrasts combine physical trajectory changes and features; no retuning of matched sham controls.
+
+## Audit and caveats
+- A pair of opposite external acceleration pulses has zero summed external impulse, not zero work or displacement. In the undamped free integrator, the first pulse leaves position displacement I*dt^2 after the second cancels the velocity increment. Natural dynamics add further differences. The supplied curvature estimator is not necessarily a causal probe estimate. Diagnostic shadow is not used by the controller.
+- The supplied PI/EMA are scalar gain scheduling variants, not exhaustive textbook control baselines; fixed base gains, restricted search ranges, different consultation frequency; PI charged each tick. Neither is fully tuned across equivalent information/actuation/cost. Constant controller's high gains are free in operation ledger; actuation effort, physical energy, gain change and stability are not priced. Probe shadow diagnostic partly charged, actual operations not instrumented.
+- M3 is identical to unprobed persistent; M4 identical to probed persistent. M4 uses the same single index internally, not a separately optimized full-information controller. M2 computes full feature vector before quantizing; M1 also computes unused features and incurs same charge. Bit is not an independently measured communication saving. Constant-positive matched control retains those unnecessary charges deliberately.
+- Regime shift is a change in damping/coupling and added load at fixed known evaluation time, present in both train and eval; not a novel held-out obstruction family. A consultation is scheduled immediately after that event. Only initial conditions held out. Metrics final position norm and average norm do not enforce reach-and-hold, velocity or safety constraints; no endpoint criterion changes were made to this pilot.
+- Hypotheses: neither persistence nor probing beats tuned constants overall. The information claim needs a test where fixed actions face a genuine unavoidable trade-off. This is a result about this modeled task and cost scheme, not a universal refutation of feedback or cross-substrate computation.
+
+## Next recommended experiment
+Stop adding variants on this plant. Freeze objective and externally justified actuation/energy budgets, hold criterion and time horizon in a new benchmark with hidden regime-dependent conflicting intervention effects, unpredictable shift times and disjoint test regimes. Establish an oracle gap between best fixed and state-aware interventions before attempting to infer useful information. Compare fixed schedules, feedback, action oracle and equal-budget memory, with real packet and sham controls. Do not engineer a win for a particular architecture; if no oracle gap, there is no question for adaptation to answer on that task.
+
+Attribution: Gemini (Google), original design/code, relayed by Zee; ChatGPT, vectorized implementation, execution, audit. No provider endorsement.
