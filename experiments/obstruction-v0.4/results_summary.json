@@ -1,0 +1,229 @@
+{
+  "status": "Selected aggregate values transcribed from actual local JSON outputs; rerun scripts for complete machine-generated JSON including tuned parameters",
+  "config": {
+    "train_seeds": [
+      400,
+      415
+    ],
+    "eval_seeds": [
+      500,
+      523
+    ],
+    "ticks": 180,
+    "op_weight": 0.0001
+  },
+  "held_out_evaluation": {
+    "ctrl_source_only": {
+      "r_final": 0.35622,
+      "auc": 0.58699,
+      "inc_ops": 0,
+      "net_final": 0,
+      "net_auc": 0,
+      "by_regime_net_final": {
+        "stagnation": 0,
+        "oscillation": 0,
+        "drift": 0,
+        "sudden_lock_at_t90": 0
+      }
+    },
+    "ctrl_tuned_constant": {
+      "r_final": 0.1735,
+      "auc": 0.31776,
+      "inc_ops": 0,
+      "net_final": 0.18272,
+      "net_auc": 0.26923,
+      "by_regime_net_final": {
+        "stagnation": 0.12566,
+        "oscillation": 0.19347,
+        "drift": 0.21372,
+        "sudden_lock_at_t90": 0.19804
+      }
+    },
+    "ctrl_classical_pi": {
+      "r_final": 0.24548,
+      "auc": 0.4191,
+      "inc_ops": 1800,
+      "net_final": -0.06926,
+      "net_auc": -0.01211,
+      "by_regime_net_final": {
+        "stagnation": -0.06479,
+        "oscillation": -0.17918,
+        "drift": 0.00051,
+        "sudden_lock_at_t90": -0.03357
+      }
+    },
+    "ctrl_smooth_gain_schedule": {
+      "r_final": 0.29816,
+      "auc": 0.44292,
+      "inc_ops": 2160,
+      "net_final": -0.15793,
+      "net_auc": -0.07193,
+      "by_regime_net_final": {
+        "stagnation": -0.11493,
+        "oscillation": -0.31043,
+        "drift": -0.0871,
+        "sudden_lock_at_t90": -0.11926
+      }
+    },
+    "local_stateless_obs_no_probe": {
+      "r_final": 0.30917,
+      "auc": 0.51933,
+      "inc_ops": 128,
+      "net_final": 0.03425,
+      "net_auc": 0.05485,
+      "by_regime_net_final": {
+        "stagnation": 0.04294,
+        "oscillation": 0.01993,
+        "drift": 0.04673,
+        "sudden_lock_at_t90": 0.02741
+      }
+    },
+    "local_persistent_obs_no_probe": {
+      "r_final": 0.27145,
+      "auc": 0.47008,
+      "inc_ops": 128,
+      "net_final": 0.07198,
+      "net_auc": 0.10411,
+      "by_regime_net_final": {
+        "stagnation": 0.10231,
+        "oscillation": -0.04053,
+        "drift": 0.1596,
+        "sudden_lock_at_t90": 0.06653
+      }
+    },
+    "probe_only_persistent": {
+      "r_final": 0.20545,
+      "auc": 0.43924,
+      "inc_ops": 400,
+      "net_final": 0.11077,
+      "net_auc": 0.10775,
+      "by_regime_net_final": {
+        "stagnation": 0.0926,
+        "oscillation": 0.01429,
+        "drift": 0.18951,
+        "sudden_lock_at_t90": 0.14669
+      }
+    },
+    "local_persistent_obs_with_probe": {
+      "r_final": 0.21185,
+      "auc": 0.43966,
+      "inc_ops": 400,
+      "net_final": 0.10437,
+      "net_auc": 0.10732,
+      "by_regime_net_final": {
+        "stagnation": 0.09307,
+        "oscillation": -0.01442,
+        "drift": 0.19517,
+        "sudden_lock_at_t90": 0.14367
+      }
+    },
+    "M1_scalar_r_only": {
+      "r_final": 0.29465,
+      "auc": 0.47347,
+      "inc_ops": 128,
+      "net_final": 0.04877,
+      "net_auc": 0.10072,
+      "by_regime_net_final": {
+        "stagnation": 0.10153,
+        "oscillation": -0.08912,
+        "drift": 0.13976,
+        "sudden_lock_at_t90": 0.04291
+      }
+    },
+    "M2_1bit_sign": {
+      "r_final": 0.18388,
+      "auc": 0.40545,
+      "inc_ops": 128,
+      "net_final": 0.15954,
+      "net_auc": 0.16873,
+      "by_regime_net_final": {
+        "stagnation": 0.11525,
+        "oscillation": 0.00236,
+        "drift": 0.28138,
+        "sudden_lock_at_t90": 0.23919
+      }
+    },
+    "M3_1scalar_index": {
+      "r_final": 0.27145,
+      "auc": 0.47008,
+      "inc_ops": 128,
+      "net_final": 0.07198,
+      "net_auc": 0.10411,
+      "by_regime_net_final": {
+        "stagnation": 0.10231,
+        "oscillation": -0.04053,
+        "drift": 0.1596,
+        "sudden_lock_at_t90": 0.06653
+      }
+    },
+    "M4_full_summary_with_probe": {
+      "r_final": 0.21185,
+      "auc": 0.43966,
+      "inc_ops": 400,
+      "net_final": 0.10437,
+      "net_auc": 0.10732,
+      "by_regime_net_final": {
+        "stagnation": 0.09307,
+        "oscillation": -0.01442,
+        "drift": 0.19517,
+        "sudden_lock_at_t90": 0.14367
+      }
+    }
+  },
+  "shadow_probe_validity_audit": {
+    "num_probe_events": 1152,
+    "mean_causal_probe_est": 0.009556,
+    "mean_true_shadow_delta_r": -0.007544,
+    "pearson_r_causal_vs_true_shadow": 0.354
+  },
+  "post_hoc_controls": {
+    "bit_positive_fraction": 0.7838541666666666,
+    "by_regime_positive_fraction": [
+      0.4791666666666667,
+      0.96875,
+      0.9791666666666666,
+      0.7083333333333334
+    ],
+    "always_positive_same_params": [
+      0.16049,
+      0.17032
+    ],
+    "always_negative_same_params": [
+      -0.1201,
+      0.00075
+    ],
+    "always_positive_retuned": [
+      0.16561,
+      0.15904
+    ],
+    "expanded_constant": [
+      0.22739,
+      0.3395
+    ],
+    "expanded_constant_gains": [
+      1.45,
+      1.45
+    ],
+    "probe_full": [
+      0.10437,
+      0.10732
+    ],
+    "probe_withheld": [
+      0.03734,
+      0.07238
+    ],
+    "sham_withheld": [
+      0.04754,
+      0.07484
+    ],
+    "sham_feature_enabled": [
+      0.06434,
+      0.08211
+    ],
+    "sham_shadow_max_abs_delta": 0,
+    "utility_pair_order": [
+      "net_final",
+      "net_auc"
+    ]
+  }
+}
