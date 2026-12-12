@@ -33,7 +33,7 @@ Both outcomes were predicted in the preregistration.
 2. **The value plateaus at a small local budget.** H = 24 and H = 60 are identical (+0.0205). All the
    decision value is bought for about **3.2 ms of local CPU per decision**. Longer, base-policy rollouts are
    worse: noisier single-sample futures.
-3. **The gain comes from weakening edges to cut hazard** (hazard 0.058 → 0.021), not from more delivery.
+3. **The gain comes from weakening edges to cut hazard** (held-out hazard 0.049 → 0.024; delivery slightly lower, 0.509 → 0.504).
    Delivery is saturated, as in H1.
 
 ### Propagation from local computation to the objective [evidence]
