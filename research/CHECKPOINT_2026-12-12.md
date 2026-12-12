@@ -1,8 +1,9 @@
 # Research checkpoint, 2026-12-12 — consolidated research position
 
 **Status: consolidated research position after review by all three collaborators; approved by Zee on
-2026-12-12. Marked by the tag `research-checkpoint-2026-12-12`, which closes an exploratory research cycle.
-Not a numbered architecture release, not a validated architecture, and not a completed structure-discovery
+2026-12-12. This closes an exploratory research cycle. **Canonical reference: approval commit `9476917`.**
+The intended tag name `research-checkpoint-2026-12-12` is **deferred, not created**: this session's git proxy
+refuses tag pushes, and the tag was not worked around. Not a formal release, not a numbered architecture release, not a validated architecture, and not a completed structure-discovery
 programme. The original Loom architecture is not vindicated.**
 
 Assembled by Claude (Anthropic, Opus 5.5) at Zee's request, from the repository's `main` branch and the five
@@ -415,8 +416,10 @@ as proxies whose propagation is itself measured.
 | **ChatGPT** (OpenAI, GPT-6.2) | Repository access; archived v0.5 results | Confirmed its attributions subject to execution-provenance qualifications (§2.1). Recalculated the v0.5 load-regime share (62.858%). Asked to distinguish reported execution, verified contents and independent reproduction; to preserve Loom v0.1's original provenance without retrospective verification claims; and to qualify the 960 vs 6.5 comparison. Supplied the structure-discovery design qualifications (§10). |
 | **Claude** (Anthropic, Opus 5.5) | Repository access; author of G0–K0 | Drafted the checkpoint (`b03c0fc`) and this revision. The levels of verification it reports for Claude's own work are self-reproductions, not independent ones. |
 
-Zee directed the series, relayed reviews, approved this position on 2026-12-12 and chose the tag name
-`research-checkpoint-2026-12-12` in preference to a numbered architecture release.
+Zee directed the series, relayed reviews and approved this position on 2026-12-12 (approval commit `9476917`,
+the canonical checkpoint reference). Zee chose `research-checkpoint-2026-12-12` as the intended tag name, in
+preference to a numbered architecture release, then deferred the tag rather than add tooling or work around the
+session's permission boundary. The tag has not been created. The research cycle is closed.
 
 ---
 
