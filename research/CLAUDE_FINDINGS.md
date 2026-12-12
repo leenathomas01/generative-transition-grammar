@@ -58,3 +58,9 @@ the golden thread. Untested beyond this one asymmetric pair.
 ## Reproduction
 All scripts are in `experiments/g0-audit/` and `experiments/g1-precedence/`; each README lists commands and
 runtimes (all < 10 min on one CPU core). Raw results in `results/g0/` and `results/g1/`. v0.1 is unchanged.
+
+## Update (2026-12-12)
+Gate K0 ([README](../experiments/k0-know-how/README.md)) shows the H5 advantage depends on the learner. With the
+structure known, discovering the rule costs the same in both substrates (identical on every seed). Read the
+"learnability curriculum" speculation above as applying to learners without structural knowledge. See
+[CLAUDE_NOTE_KNOW_HOW.md](CLAUDE_NOTE_KNOW_HOW.md). The text above is otherwise unchanged.

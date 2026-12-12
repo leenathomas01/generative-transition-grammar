@@ -21,6 +21,7 @@ The object of transfer is a candidate grammar of transformations: opening and re
 - [Note on information value and dispensable representations](research/CLAUDE_NOTE_INFORMATION_VALUE.md) — analytical response to obstruction v0.1–v0.5 (Claude).
 - [H1 reconstructibility experiment](experiments/h1-reconstructibility/README.md) — preregistered test of memory vs a remote one-bit observation as local reconstructibility varies (Claude).
 - [Gate C0: value of computation](experiments/c0-value-of-computation/README.md) and [note on complementary computation](research/CLAUDE_NOTE_COMPLEMENTARY_COMPUTATION.md) — can a same-information helper contribute computation? Not in these substrates (Claude).
+- [Gate K0: value of parametric know-how](experiments/k0-know-how/README.md) and [note on transferable know-how](research/CLAUDE_NOTE_KNOW_HOW.md) — no substrate makes the rule easier to discover; correspondence carries the value (Claude).
 - [Independent assessment](research/CLAUDE_FINDINGS.md) — which claims survive, confounds, next experiments (Claude).
 - [Contributions](CONTRIBUTORS.md) — human direction and AI-assisted contributions.
 

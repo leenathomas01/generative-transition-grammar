@@ -1,0 +1,107 @@
+{
+ "springs": {
+  "K0a oracle - identify_plan": {
+   "est": [
+    0.0271,
+    0.0164,
+    0.0401
+   ],
+   "delta": 0.0181,
+   "pass_": true
+  },
+  "  (secondary) oracle - identify_use": {
+   "est": [
+    0.0273,
+    0.017,
+    0.0394
+   ]
+  },
+  "K0c validated - unknown_corr": {
+   "est": [
+    0.0246,
+    0.0141,
+    0.0377
+   ]
+  },
+  "K0c unknown_corr - identify_plan": {
+   "est": [
+    0.0025,
+    -0.0011,
+    0.0068
+   ]
+  },
+  "K0c pass": true,
+  "K0d validated - oracle (max abs)": {
+   "max_abs": 0.0,
+   "pass_": true
+  },
+  "K0e": {
+   "discovery_visits": 2.15,
+   "discovery_ticks": 6.45,
+   "practice_score_loss": [
+    0.0271,
+    0.0164,
+    0.0401
+   ],
+   "correct": 1.0,
+   "bits": 2.58
+  }
+ },
+ "queues": {
+  "K0a oracle - identify_plan": {
+   "est": [
+    0.0119,
+    0.005,
+    0.021
+   ],
+   "delta": 0.0212,
+   "pass_": false
+  },
+  "  (secondary) oracle - identify_use": {
+   "est": [
+    0.0159,
+    0.0073,
+    0.0266
+   ]
+  },
+  "K0c validated - unknown_corr": {
+   "est": [
+    0.0154,
+    0.0068,
+    0.0269
+   ]
+  },
+  "K0c unknown_corr - identify_plan": {
+   "est": [
+    -0.0035,
+    -0.0086,
+    0.0001
+   ]
+  },
+  "K0c pass": false,
+  "K0d validated - oracle (max abs)": {
+   "max_abs": 0.0,
+   "pass_": true
+  },
+  "K0e": {
+   "discovery_visits": 2.15,
+   "discovery_ticks": 6.45,
+   "practice_score_loss": [
+    0.0119,
+    0.005,
+    0.021
+   ],
+   "correct": 1.0,
+   "bits": 2.58
+  }
+ },
+ "K0b discovery visits springs - queues": {
+  "est": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "pass_": true,
+  "identical_all_seeds": true
+ }
+}
