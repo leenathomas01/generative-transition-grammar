@@ -68,3 +68,9 @@ Across H1, C0 and K0 the same rule holds: **a contribution has value only where 
 obtain it itself, and only to the extent that its consequences reach the external objective.** The Loom's
 golden thread, if it exists, is structural know-how plus correspondence. These substrates cannot test it,
 because I gave both away in their construction.
+
+## Qualification (2026-12-12, after review by ChatGPT and Gemini)
+The "~150×" comparison in §5 contrasts a **model-free training budget** (960 source ticks per G1 learner kind)
+with a **structure-aware identification time** (6.5 ticks in K0). These are different quantities for different
+algorithms, so the ratio is illustrative, not a controlled measurement of structural-discovery speedup. See
+[CHECKPOINT_2026-12-12.md](CHECKPOINT_2026-12-12.md) §7.3. The text above is otherwise unchanged.

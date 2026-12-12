@@ -2,7 +2,7 @@
 
 A substrate-independent framework for discovering, composing, transferring and revising structural operators that reshape reachable state spaces through local feedback. Experimental research into adaptive transition grammars, emergent computational primitives and cross-substrate generalization.
 
-**Status: exploratory research, v0.1 checkpoint (2026-12-11).** Substrate independence is a hypothesis, not an established property.
+**Status: exploratory research, v0.1 checkpoint (2026-12-11); consolidated research position 2026-12-12, pending approval ([checkpoint](research/CHECKPOINT_2026-12-12.md)).** Substrate independence is a hypothesis, not an established property. The description below is the founding proposal, preserved as written.
 
 ## Research question
 
@@ -12,7 +12,7 @@ The object of transfer is a candidate grammar of transformations: opening and re
 
 ## Start here
 
-- **[Research checkpoint, 2026-12-12 (draft for review)](research/CHECKPOINT_2026-12-12.md)** — consolidation of everything below and the obstruction branches: claim matrix, evidence classes, what the experimenter supplied, open question on structure discovery. Not a release.
+- **[Research checkpoint, 2026-12-12 — consolidated research position](research/CHECKPOINT_2026-12-12.md)** (reviewed by Gemini, ChatGPT and Claude; subject to Zee's approval; not a release): claim matrix, evidence classes, Gate 0 as a successful stop, supplied-knowledge audit, six-role contribution ledger, preserved open directions, and the structure-discovery question. **The original architecture has not been vindicated; it is preserved as a historical research hypothesis.**
 
 - [Conceptual lineage](docs/ORIGINS.md) — founding discussion, cross-domain analogies, and hypotheses.
 - [Architecture sketch](docs/ARCHITECTURE.md) — primitive operators, scaffold/frontier roles, local grounding, compositional verbs and accounting.
