@@ -12,6 +12,8 @@ The object of transfer is a candidate grammar of transformations: opening and re
 
 ## Start here
 
+- **[Research checkpoint, 2026-12-12 (draft for review)](research/CHECKPOINT_2026-12-12.md)** — consolidation of everything below and the obstruction branches: claim matrix, evidence classes, what the experimenter supplied, open question on structure discovery. Not a release.
+
 - [Conceptual lineage](docs/ORIGINS.md) — founding discussion, cross-domain analogies, and hypotheses.
 - [Architecture sketch](docs/ARCHITECTURE.md) — primitive operators, scaffold/frontier roles, local grounding, compositional verbs and accounting.
 - [The Loom of Turns v0.1](experiments/loom-v0.1/README.md) — two-substrate exploratory experiment, actual findings and limitations.
