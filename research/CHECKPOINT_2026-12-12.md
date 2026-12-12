@@ -1,7 +1,8 @@
 # Research checkpoint, 2026-12-12 — consolidated research position
 
-**Status: consolidated research position after review by all three collaborators, subject to Zee's approval.
-Not a release, not a version tag, not a validated architecture, and not a completed structure-discovery
+**Status: consolidated research position after review by all three collaborators; approved by Zee on
+2026-12-12. Marked by the tag `research-checkpoint-2026-12-12`, which closes an exploratory research cycle.
+Not a numbered architecture release, not a validated architecture, and not a completed structure-discovery
 programme. The original Loom architecture is not vindicated.**
 
 Assembled by Claude (Anthropic, Opus 5.5) at Zee's request, from the repository's `main` branch and the five
@@ -341,7 +342,7 @@ identifiable design, incorporating ChatGPT's qualifications (supported by Gemini
 
 ---
 
-## 11. Architecture position (agreed by all three collaborators, subject to Zee's approval)
+## 11. Architecture position (agreed by all three collaborators; approved by Zee)
 
 The **original Loom architecture is preserved as a historical research hypothesis**. `docs/ORIGINS.md` and
 `docs/ARCHITECTURE.md` are unchanged. For the **active research programme**:
@@ -414,7 +415,8 @@ as proxies whose propagation is itself measured.
 | **ChatGPT** (OpenAI, GPT-6.2) | Repository access; archived v0.5 results | Confirmed its attributions subject to execution-provenance qualifications (§2.1). Recalculated the v0.5 load-regime share (62.858%). Asked to distinguish reported execution, verified contents and independent reproduction; to preserve Loom v0.1's original provenance without retrospective verification claims; and to qualify the 960 vs 6.5 comparison. Supplied the structure-discovery design qualifications (§10). |
 | **Claude** (Anthropic, Opus 5.5) | Repository access; author of G0–K0 | Drafted the checkpoint (`b03c0fc`) and this revision. The levels of verification it reports for Claude's own work are self-reproductions, not independent ones. |
 
-Zee directed the series, relayed reviews and holds approval over this position and any release or tag.
+Zee directed the series, relayed reviews, approved this position on 2026-12-12 and chose the tag name
+`research-checkpoint-2026-12-12` in preference to a numbered architecture release.
 
 ---
 
